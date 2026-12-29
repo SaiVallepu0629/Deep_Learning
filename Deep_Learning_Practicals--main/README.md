@@ -120,14 +120,16 @@ jupyter notebook
 
 ## 👨‍💻 Author
 
-**SEELAM ANIL REDDY**
+** SAIBABA VALLEPU**
 
-🎓 B.Tech – Computer Science and Engineering (2026)
+🎓 B.Tech – Computer Science and Engineering (2023)
 
 💡 Aspiring Data Scientist | Machine Learning | Deep Learning | Python Developer
 
-- GitHub: https://github.com/anilreddy-043
-- LinkedIn: https://www.linkedin.com/in/anil-reddy-seelam/
+- GitHub: https://github.com/SaiVallepu0629
+- LinkedIn: www.linkedin.com/in/sai-vallepu-29june2000
+
+
 
 ## ⭐ Support
 
