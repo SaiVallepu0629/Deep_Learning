@@ -214,7 +214,7 @@ Please review the dataset license before redistribution or commercial use.
 
 ## 15. Author
 
-**SEELAM ANIL REDDY**
+**SAIBABA VALLEPU**
 
 B.Tech – Computer Science and Engineering
 
@@ -226,9 +226,9 @@ Areas of Interest:
 - Artificial Intelligence
 - Industrial Anomaly Detection
 
-GitHub: https://github.com/anilreddy-043
+GitHub: https://github.com/SaiVallepu0629
 
-LinkedIn: https://www.linkedin.com/in/anil-reddy-seelam/
+LinkedIn: https://www.linkedin.com/in/sai-vallepu/
 
 ---
 
