@@ -152,13 +152,13 @@ scikit-learn
 
 ## 👨‍💻 Author
 
-**SEELAM ANIL REDDY**
+**SAIBABA VALLEPU**
 
 Aspiring Data Scientist | Machine Learning | Deep Learning | Python
 
-🔗 GitHub: https://github.com/anilreddy-043
+🔗 GitHub: https://github.com/SaiVallepu0629
 
-🔗 LinkedIn: https://www.linkedin.com/in/anil-reddy-seelam/
+🔗 LinkedIn: https://www.linkedin.com/in/sai-vallepu/
 
 ---
 
