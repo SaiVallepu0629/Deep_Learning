@@ -170,15 +170,15 @@ Open `Movie_Review_Sentiment_Analysis.ipynb` and execute the cells step by step.
 
 ## 👨‍💻 Author
 
-**SEELAM ANIL REDDY**
+**SAIBABA VALLEPU**
 
 🎓 B.Tech – Computer Science and Engineering (2026)
 
 💻 Aspiring Data Scientist | Data Analyst | Python Developer
 
-🔗 **GitHub:** https://github.com/anilreddy-043
+🔗 **GitHub:** https://github.com/SaiVallepu0629
 
-🔗 **LinkedIn:** https://www.linkedin.com/in/anil-reddy-seelam/
+🔗 **LinkedIn:** https://www.linkedin.com/in/sai-vallepu/
 
 ## ⭐ Acknowledgment
 
